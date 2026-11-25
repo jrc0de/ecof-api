@@ -11,14 +11,14 @@
     "knip": "knip"
   },
   "dependencies": {
-    "hono": "^4.13.17",
-    "node-ical": "^0.27.5"
+    "hono": "^4.13.22",
+    "node-ical": "^0.27.6"
   },
   "devDependencies": {
-    "@types/bun": "^1.4.4",
-    "@types/node": "^26.6.6",
-    "knip": "^6.44.2",
-    "oxlint": "^1.92.0"
+    "@types/bun": "^1.4.5",
+    "@types/node": "^26.6.10",
+    "knip": "^6.48.0",
+    "oxlint": "^1.95.0"
   },
   "engines": {
     "bun": "1.4.4"
