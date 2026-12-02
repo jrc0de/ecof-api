@@ -12,6 +12,8 @@ const calendars: Record<string, string> = {
     "https://calendar.google.com/calendar/ical/73bad447c0fade6c9e4fd38e50fd3d661de808ca5833249c3c4eda05fedc8550@group.calendar.google.com/public/basic.ics",
   orleans:
     "https://calendar.google.com/calendar/ical/a619baa6e99f4d08abee8429129ed7c3f508140214b7c63650a67a1e5111f503@group.calendar.google.com/public/basic.ics",
+  charite:
+    "https://calendar.google.com/calendar/ical/f08a10a329ceadf29807d8f2aa703e30095e9ad9f4831905ab96a6cba30eb8f6%40group.calendar.google.com/public/basic.ics",
   stloup:
     "https://calendar.google.com/calendar/ical/fe0500e4cb7f078423e6384532189da56fd79192b150997a12417fa9b0aab91e@group.calendar.google.com/public/basic.ics",
   vannes:
